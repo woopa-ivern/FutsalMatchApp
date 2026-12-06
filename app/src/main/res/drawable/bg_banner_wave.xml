@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vector banner Beranda dengan aksen lengkungan gelombang (wave) & lingkaran lapangan -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="190dp"
+    android:viewportWidth="360"
+    android:viewportHeight="190">
+    <!-- Latar utama warna Lapangan dengan sudut membulat -->
+    <path
+        android:fillColor="#0B5D4B"
+        android:pathData="M18,0 L342,0 Q360,0 360,18 L360,172 Q360,190 342,190 L18,190 Q0,190 0,172 L0,18 Q0,0 18,0 Z" />
+    <!-- Aksen gelombang (wave) halus di bagian bawah banner -->
+    <path
+        android:fillColor="#073B30"
+        android:pathData="M0,136 C90,104 210,176 360,122 L360,172 Q360,190 342,190 L18,190 Q0,190 0,172 Z" />
+    <!-- Garis tengah & lingkaran lapangan futsal halus di sisi kanan -->
+    <path
+        android:strokeColor="#1F7A65"
+        android:strokeWidth="2"
+        android:pathData="M240,95 L360,95" />
+    <path
+        android:strokeColor="#1F7A65"
+        android:strokeWidth="2"
+        android:pathData="M310,45 A50,50 0 1,0 310,145 A50,50 0 1,0 310,45 Z" />
+    <!-- Titik bola kuning peluit sebagai aksen visual -->
+    <path
+        android:fillColor="#FFC21A"
+        android:pathData="M310,87 A8,8 0 1,0 310,103 A8,8 0 1,0 310,87 Z" />
+</vector>
